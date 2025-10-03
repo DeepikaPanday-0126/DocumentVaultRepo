@@ -1,0 +1,6 @@
+@DocumentVaultAPI_HostAddress = http://localhost:5026
+
+GET {{DocumentVaultAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
