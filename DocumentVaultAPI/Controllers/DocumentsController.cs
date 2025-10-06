@@ -45,7 +45,6 @@ namespace DocumentVaultAPI.Controllers
             if (latestDoc == null)
                 return NotFound(new { message = "Document not found" });
 
-            // Return metadata + file download link (or just metadata if you want)
             return Ok(new
             {
             
@@ -112,7 +111,7 @@ namespace DocumentVaultAPI.Controllers
             if (!System.IO.File.Exists(filePath))
                 return NotFound();
 
-            var mimeType = "text/plain"; // adjust based on file type
+            var mimeType = "text/plain"; 
             var fileBytes = System.IO.File.ReadAllBytes(filePath);
 
             return File(fileBytes, mimeType, filename);
