@@ -1,1 +1,9 @@
-testDocumnts
+1. NLP (Natural Language Processing)
+
+Focus: Text data (chatbots, search engines, summarization, sentiment analysis, LLMs).
+
+Industry Demand: Extremely high — companies use NLP for AI assistants, customer support, fraud detection, healthcare, and search.
+
+Future Scope: Growing rapidly due to GenAI, ChatGPT-like apps, multilingual AI, and enterprise adoption.
+
+Best for you if: You enjoy working with language, text, and AI assistants.

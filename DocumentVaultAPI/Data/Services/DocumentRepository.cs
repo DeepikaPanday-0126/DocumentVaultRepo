@@ -1,4 +1,4 @@
-﻿using DocumentVaultAPI.Data.Interfaces;
+﻿using DocumentVaultAPI.Domain.Interfaces;
 using DocumentVaultAPI.Domain.Models;
 using Microsoft.Data.SqlClient;
 using System.Data;

@@ -1,6 +1,6 @@
 ﻿using DocumentVaultAPI.Domain.Models;
 
-namespace DocumentVaultAPI.Data.Interfaces
+namespace DocumentVaultAPI.Domain.Interfaces
 {
     public interface IDocumentRepository
     {

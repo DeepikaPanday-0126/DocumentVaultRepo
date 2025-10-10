@@ -1,0 +1,3 @@
+RxJS operators — mergeMap, switchMap, concatMap, and exhaustMap — are higher-order mapping operators used to handle observables inside observables (for example, HTTP calls inside another stream).
+
+All of them map a source observable to an inner observable, but they differ in how they subscribe to the inner observables and how they handle concurrent emissions.

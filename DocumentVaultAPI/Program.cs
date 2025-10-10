@@ -1,12 +1,12 @@
 ﻿using DocumentVaultAPI.Business.Interfaces;
 using DocumentVaultAPI.Business.Services;
 using DocumentVaultAPI.Data;
-using DocumentVaultAPI.Data.Interfaces;
 using DocumentVaultAPI.Data.Services;
 using Microsoft.OpenApi.Models;
 using System.Text;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
+using DocumentVaultAPI.Domain.Interfaces;
 
 
 var builder = WebApplication.CreateBuilder(args);

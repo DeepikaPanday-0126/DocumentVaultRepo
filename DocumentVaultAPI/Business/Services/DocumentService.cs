@@ -1,5 +1,5 @@
 ﻿using DocumentVaultAPI.Business.Interfaces;
-using DocumentVaultAPI.Data.Interfaces;
+using DocumentVaultAPI.Domain.Interfaces;
 using DocumentVaultAPI.Domain.Models;
 
 namespace DocumentVaultAPI.Business.Services
